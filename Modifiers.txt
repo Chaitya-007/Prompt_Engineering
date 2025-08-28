@@ -1,0 +1,7 @@
+Qualifiers :
+Use "some", "most", "all" or "none" to refine your request.
+E.g "What are some popular activities in Tokyo?"
+
+Adjectives: 
+Spice up your AI's language with words like "funny", "spooky","exciting", and see the magic happen.
+Whatever is your story, add "touching" to the prompt.

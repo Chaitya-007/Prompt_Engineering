@@ -1,0 +1,9 @@
+What you ask is what you receive.
+
+Think of it as game plan.
+
+1] Tell the AI what you should be.
+2] Clearly state what you need.
+3] Directly specify on clarifying the content.
+4] Interact, see it's clarification and refine it's response.
+5] If response is not what you want, then refine and again prompt start on.
